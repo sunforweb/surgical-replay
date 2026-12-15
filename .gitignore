@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+*.log
+figures/preview/
+figures/*.pdf
+lost_in_conversation/logs*/
